@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ingresar</title><link rel="stylesheet" href="/static/estilos.css"></head>
+<body class="centrado">
+<form method="post" action="/login" class="tarjeta login">
+  <h1>Facturación</h1>
+  {% if error %}<p class="error">{{ error }}</p>{% endif %}
+  <label>Email<input type="email" name="email" required autofocus></label>
+  <label>Contraseña<input type="password" name="password" required></label>
+  <button type="submit">Ingresar</button>
+</form>
+</body></html>

@@ -1,0 +1,17 @@
+<table>
+<thead><tr><th>N°</th><th>Empresa</th><th>Cliente</th><th>Fecha</th>
+<th>Estado</th><th class="num">Ítems</th><th class="num">Total</th></tr></thead>
+<tbody>
+{% for f in filas %}
+<tr onclick="location='/presupuestos/{{ f.id }}'" class="clickeable">
+  <td>{{ f.numero }}{% if f.tipo == 'licitacion' %} <span class="tag">lic</span>{% endif %}</td>
+  <td>{{ f.empresa }}</td><td>{{ f.cliente }}</td>
+  <td>{{ f.fecha.strftime('%d/%m/%Y') }}</td>
+  <td><span class="estado {{ f.estado|lower }}">{{ f.estado }}</span></td>
+  <td class="num">{{ f.items }}</td>
+  <td class="num">{{ f.monedas }} {{ f.total|money }}</td>
+</tr>
+{% else %}
+<tr><td colspan="7" class="vacio">Sin resultados</td></tr>
+{% endfor %}
+</tbody></table>

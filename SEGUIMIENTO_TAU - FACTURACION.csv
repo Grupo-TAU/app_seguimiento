@@ -1,0 +1,34 @@
+ID Presupuesto / Licitación,Empresa,Cliente,Servicio,Moneda,Modalidad,Estado proyecto,Habilitado facturar,Total ref. presupuesto,Total facturado,Saldo por facturar,Estado facturación,Estado pago,Observaciones,N° facturas,Última factura,Pendiente cobro
+26001,DICA,Coop. Solymar,Inspección Cámara,UYU,Cerrado,Terminado,Sí,"24.400,00","24.400,00","0,00",Facturado,Pagado,,1,30/12/1899,"0,00"
+26002,REPIPE,Esperanza Troncoso,Limp/Insp/CIPP,USD,Cerrado,Terminado,Sí,"2.835,00","2.835,00","0,00",Facturado,Pagado,,1,28/01/2026,"0,00"
+26004,GRUPO TAU,Scuola Italiana,Inspección Cámara,UYU,Cerrado,Terminado,Sí,"30.500,00","30.500,00","0,00",Facturado,Pendiente,,1,10/03/2026,"0,00"
+26006,REPIPE,Edificio Garden Golf,Limpieza e Insp.,UYU,Cerrado,Terminado,Sí,"54.900,00","54.900,00","0,00",Facturado,Pendiente,,1,19/03/2026,"0,00"
+26008,REPIPE,BROU,Insp. Columna Bajada,USD,Cerrado,Terminado,Sí,"488,00","488,00","0,00",Facturado,Pendiente,,1,20/03/2026,"0,00"
+26009,REPIPE,Néstor Martinez,Inspección Cámara,USD,Cerrado,Terminado,Sí,"250,00","250,00","0,00",Facturado,Pagado,,1,23/02/2026,"0,00"
+26010,REPIPE,Néstor Martinez,Blueligth,USD,Cerrado,Terminado,Sí,"2.500,00","0,00","2.500,00",Sin facturar,Pagado,,1,30/12/1899,"0,00"
+26012,GRUPO TAU,Concreto,Limpieza,UYU,Unitario,Terminado,Sí,"362.950,00","362.950,00","0,00",Facturado,Pendiente,,1,13/03/2026,"0,00"
+26014,REPIPE,Alta Gama Automotora,Blueligth,USD,Cerrado,Avance facturable,Sí,"1.000,00","1.000,00","0,00",Facturado,Pagado,,1,23/02/2026,"0,00"
+26016,REPIPE,Andrea Hernández,Blueligth,USD,Cerrado,Terminado,Sí,"1.990,00","1.990,00","0,00",Facturado,Pagado,,1,30/12/1899,"0,00"
+26017,GRUPO TAU,Stiler,Limpieza e Insp.,UYU,Cerrado,Terminado,Sí,"585.600,00","585.600,00","0,00",Facturado,Pendiente,,1,04/03/2026,"585.600,00"
+26022,DICA,Edificio 26 de Marzo 1214,Inspección Cámara,USD,Cerrado,Terminado,Sí,"305,00","305,00","0,00",Facturado,Pagado,,1,20/03/2026,"0,00"
+26026,GRUPO TAU,Diano Construcciones,Limpieza Camión,UYU,Unitario,Terminado,Sí,"136.640,00","136.640,00","0,00",Facturado,Pendiente,,2,22/07/2026,"136.640,00"
+26027,REPIPE,Domingo Torres 4449,Blueligth,USD,Cerrado,No iniciado,No,"2.084,00","0,00","2.084,00",Sin facturar,Pagado,,1,30/12/1899,"0,00"
+26031,GRUPO TAU,Parque Guarani,Inspección Cámara,UYU,Cerrado,Terminado,Sí,"20.740,00","20.740,00","0,00",Facturado,Pendiente,,1,18/03/2026,"0,00"
+26032,GRUPO TAU,Concreto,Limpieza,UYU,Unitario,Terminado,Sí,"136.640,00","136.640,00","0,00",Facturado,Pendiente,,1,13/03/2026,"0,00"
+26033,GRUPO TAU,CIEMSA,Limpieza Camión,UYU,Unitario,Terminado,Sí,"34.160,00","34.160,00","0,00",Facturado,Pendiente,,1,19/03/2026,"0,00"
+26034,GRUPO TAU,Edificio Almeria,Limpieza e Insp.,UYU,Cerrado,Terminado,Sí,"34.160,00","34.160,00","0,00",Facturado,Pagado,,1,21/01/2026,"0,00"
+26035,GRUPO TAU,Ariel Zivov,Inspección Cámara,USD,Cerrado,Terminado,Sí,"250,00","250,00","0,00",Facturado,Pagado,,1,23/02/2026,"0,00"
+26036,GRUPO TAU,CIEMSA,Inspeccion robot,UYU,Cerrado,Terminado,Sí,"81.130,00","81.130,00","0,00",Facturado,Pendiente,,1,23/03/2026,"0,00"
+26037,REPIPE,André Bentancourt,Blueligth,USD,Cerrado,Avance facturable,Sí,"5.953,60","1.464,00","4.489,60",Parcial,Pagado,,1,13/04/2026,"0,00"
+26037,REPIPE,André Bentancourt,Blueligth,USD,Cerrado,Avance facturable,Sí,"5.953,60","1.464,00","4.489,60",Parcial,Pagado,,1,13/04/2026,"0,00"
+26040,GRUPO TAU,André Bentancourt,Limpieza e Insp.,USD,Cerrado,Terminado,Sí,"305,00","305,00","0,00",Facturado,Pagado,,1,13/04/2026,"0,00"
+25001,GRUPO TAU,BROU,Colocación Packers,USD,Cerrado,Terminado,Sí,"2.074,00","2.074,00","0,00",Facturado,Pendiente,,1,10/04/2026,"2.074,00"
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+,,,  ,,,,,,,,,,,,,

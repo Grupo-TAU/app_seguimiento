@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block contenido %}
+<a href="/presupuestos" class="volver">← Presupuestos</a>
+<h1>{{ p.numero }} — {{ p.cliente }}</h1>
+<section class="tarjeta ficha">
+  <div><span>Empresa</span><strong>{{ p.empresa }}</strong></div>
+  <div><span>Fecha</span><strong>{{ p.fecha.strftime('%d/%m/%Y') }}</strong></div>
+  <div><span>Estado</span><strong>{{ p.estado }}</strong></div>
+  <div><span>RUT</span><strong>{{ p.rut or '—' }}</strong></div>
+  <div><span>Obra / Referencia</span><strong>{{ p.obra_referencia or '—' }}</strong></div>
+  <div><span>Orden de compra</span><strong>{{ p.orden_compra or '—' }}</strong></div>
+</section>
+
+<h2>Ítems</h2>
+<table>
+<thead><tr><th>Servicio</th><th>Modalidad</th><th class="num">Cant.</th>
+<th class="num">P. unit.</th><th class="num">Total</th><th class="num">Avance</th>
+<th class="num">Facturado</th><th class="num">Saldo</th></tr></thead>
+<tbody>
+{% for i in items %}
+<tr>
+  <td>{{ i.servicio }}<br><small>{{ i.descripcion or '' }}</small></td>
+  <td>{{ i.modalidad }}{% if i.unidad %} ({{ i.unidad }}){% endif %}</td>
+  <td class="num">{{ i.cantidad_efectiva }}</td>
+  <td class="num">{{ i.precio_unitario|money }}</td>
+  <td class="num">{{ i.moneda }} {{ i.monto_total|money }}</td>
+  <td class="num">{{ i.pct_avance }}%</td>
+  <td class="num">{{ i.total_facturado|money }}</td>
+  <td class="num {% if i.saldo_por_facturar and i.saldo_por_facturar > 0 %}alerta{% endif %}">
+      {{ i.saldo_por_facturar|money }}</td>
+</tr>
+{% endfor %}
+</tbody></table>
+
+<h2>Facturas</h2>
+{% if facturas %}
+<table>
+<thead><tr><th>N°</th><th>Fecha</th><th class="num">Total</th><th>Estado</th><th>Pago</th></tr></thead>
+<tbody>
+{% for f in facturas %}
+<tr><td>{{ f.numero }}</td><td>{{ f.fecha.strftime('%d/%m/%Y') }}</td>
+<td class="num">{{ f.moneda }} {{ f.total|money }}</td>
+<td>{{ f.estado }}</td><td>{{ f.estado_pago }}</td></tr>
+{% endfor %}
+</tbody></table>
+{% else %}<p class="vacio">Sin facturas.</p>{% endif %}
+{% endblock %}

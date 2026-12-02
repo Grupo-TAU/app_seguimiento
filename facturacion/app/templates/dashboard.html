@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block contenido %}
+<h1>Resumen</h1>
+{% for g in global_ %}
+<section class="tarjeta">
+  <h2>{{ g.moneda }}</h2>
+  <div class="kpis">
+    <div><span>Facturado</span><strong>{{ g.total_facturado|money }}</strong></div>
+    <div><span>Pendiente de cobro</span><strong class="alerta">{{ g.pendiente_cobro|money }}</strong></div>
+    <div><span>Saldo por facturar</span><strong>{{ g.saldo_por_facturar|money }}</strong></div>
+    <div><span>Facturas sin cobrar</span><strong>{{ g.facturas_pendientes }}</strong></div>
+  </div>
+</section>
+{% endfor %}
+
+<h2>Por empresa</h2>
+<table>
+<thead><tr><th>Empresa</th><th>Moneda</th><th class="num">Facturado</th>
+<th class="num">Pendiente cobro</th><th class="num">Saldo por facturar</th>
+<th class="num">Fact. pendientes</th></tr></thead>
+<tbody>
+{% for e in empresas %}
+<tr><td>{{ e.empresa }}</td><td>{{ e.moneda }}</td>
+<td class="num">{{ e.total_facturado|money }}</td>
+<td class="num">{{ e.pendiente_cobro|money }}</td>
+<td class="num">{{ e.saldo_por_facturar|money }}</td>
+<td class="num">{{ e.facturas_pendientes }}</td></tr>
+{% endfor %}
+</tbody></table>
+
+{% if vencidas %}
+<h2>Cobranza vencida (+60 días)</h2>
+<table>
+<thead><tr><th>Factura</th><th>Empresa</th><th>Cliente</th><th>Fecha</th>
+<th class="num">Total</th><th class="num">Días</th></tr></thead>
+<tbody>
+{% for f in vencidas %}
+<tr><td>{{ f.numero }}</td><td>{{ f.empresa }}</td><td>{{ f.cliente }}</td>
+<td>{{ f.fecha.strftime('%d/%m/%Y') }}</td>
+<td class="num">{{ f.moneda }} {{ f.total|money }}</td>
+<td class="num alerta">{{ f.dias_pendiente }}</td></tr>
+{% endfor %}
+</tbody></table>
+{% endif %}
+{% endblock %}

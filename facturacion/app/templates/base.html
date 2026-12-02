@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block titulo %}Facturación{% endblock %}</title>
+<script src="https://unpkg.com/htmx.org@2.0.4"></script>
+<link rel="stylesheet" href="/static/estilos.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a href="/" class="marca">Facturación</a>
+    <a href="/presupuestos">Presupuestos</a>
+    <a href="/facturas">Facturas</a>
+  </nav>
+  <span class="usuario">{{ usuario.email }}{% if usuario.modo %} <em>({{ usuario.modo }})</em>{% endif %}
+    <a href="/logout">salir</a></span>
+</header>
+<main>{% block contenido %}{% endblock %}</main>
+</body>
+</html>

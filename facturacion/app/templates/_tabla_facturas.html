@@ -1,0 +1,22 @@
+<table>
+<thead><tr><th>N°</th><th>Empresa</th><th>Cliente</th><th>Presup.</th><th>Fecha</th>
+<th class="num">Total</th><th>Pago</th><th>Cobro</th></tr></thead>
+<tbody>
+{% for f in filas %}
+<tr>
+  <td>{{ f.numero }}</td><td>{{ f.empresa }}</td><td>{{ f.cliente }}</td>
+  <td>{% if f.presupuesto %}<a href="/presupuestos">{{ f.presupuesto }}</a>{% else %}<span class="tag">directa</span>{% endif %}</td>
+  <td>{{ f.fecha.strftime('%d/%m/%Y') }}</td>
+  <td class="num">{{ f.moneda }} {{ f.total|money }}</td>
+  <td><span class="estado {{ f.estado_pago|lower }}">{{ f.estado_pago }}</span></td>
+  <td>{% if f.fecha_cobro %}{{ f.fecha_cobro.strftime('%d/%m/%Y') }}
+      {% else %}
+      <form method="post" action="/facturas/{{ f.id }}/pagar" class="inline">
+        <input type="date" name="fecha_cobro" required>
+        <button type="submit" class="chico">Cobrada</button>
+      </form>{% endif %}</td>
+</tr>
+{% else %}
+<tr><td colspan="8" class="vacio">Sin resultados</td></tr>
+{% endfor %}
+</tbody></table>

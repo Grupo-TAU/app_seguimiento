@@ -1,0 +1,7 @@
+ID / N°,Fecha,Nombre,Organismo/Cliente,RUT,Orden de compra,Hoja de servicio,Nº de aceptación,Nº de pedido,Mail_factura,Empresa,Servicio,Moneda,Monto sin IVA,Monto total,Estado,Correo enviado
+L01,16/4/2026,Limpieza Bocas de Tomenta Municipio E,Intendencia de Montevideo,,,1000248042,5000261445,A178677001,efactura@imm.gub.uy ,GRUPO TAU,,,,,,
+L02,23/4/2026,LP 128786,Intendencia de Montevideo,,,1000249441,5000263208,,,GRUPO TAU,,UYU,535622,"653458,84",Facturar,"4/23/2026, 11:59:58 AM"
+L03,23/04/2026,LP 128786,Intendencia de Montevideo,,,1000249446,5000263177,,,GRUPO TAU,Ajuste Febrero 2026,UYU,42582,"51950,04",Facturar,"4/23/2026, 12:01:43 PM"
+L04,23/4/2026,LP 128786,Intendencia de Montevideo,,,1000249469,5000263201,,,GRUPO TAU,Ajutse Marzo 2026,UYU,42582,"51950,04",Facturar,"4/23/2026, 12:03:09 PM"
+L05,21/5/2026,LP 128786,Intendencia de Montevideo,,,1000253715,5000268663,,,GRUPO TAU,Trabajos mes de Abril,UYU,535622,"653458,84",Facturar,"5/21/2026, 2:10:23 PM"
+L06 ,9/6/2026,ARTEAGA-CSI,CSI,,,,,,,,Trabajos mes de mayo,UYU,"975551,23","1190172,501",Facturar,"6/9/2026, 4:08:21 PM"

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block contenido %}
+<h1>Facturas</h1>
+<form class="filtros" hx-get="/facturas" hx-target="#tabla" hx-trigger="change, keyup delay:400ms from:input[name=buscar]">
+  <input type="search" name="buscar" placeholder="Cliente o número…" value="{{ buscar }}">
+  <select name="empresa">
+    <option value="">Todas las empresas</option>
+    {% for e in lista_empresas %}
+    <option value="{{ e.codigo }}" {% if empresa==e.codigo %}selected{% endif %}>{{ e.codigo }}</option>
+    {% endfor %}
+  </select>
+  <select name="pago">
+    <option value="">Todo estado de pago</option>
+    {% for s in ['Pendiente','Parcial','Pagado'] %}
+    <option value="{{ s }}" {% if pago==s %}selected{% endif %}>{{ s }}</option>
+    {% endfor %}
+  </select>
+</form>
+<div id="tabla">{% include "_tabla_facturas.html" %}</div>
+{% endblock %}
